@@ -1,0 +1,47 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env/
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Model weights and large binaries
+*.pt
+*.h5
+
+# Logs and output files
+*.log
+output/
+*.csv
+
+# Image, video, test data
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
+test_data/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Pip/Build files
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/

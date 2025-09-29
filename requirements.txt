@@ -1,0 +1,4 @@
+opencv-python-headless
+ultralytics
+torch
+numpy==1.23.1
